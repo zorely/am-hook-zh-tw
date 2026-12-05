@@ -19,11 +19,11 @@ let file = null;
 /** Worker 取不到页面的 AmI18n：错误信息按每条消息附带的 lang 选择语言 */
 const MESSAGES = {
   zh: {
-    wasm: '加载 hook.wasm 失败（HTTP {0}）',
-    noTemplate: '缺少解密模板',
-    template: '解析解密模板失败：{0}',
-    decrypt: '解密失败：{0}',
-    write: '写入 OPFS 不完整（{0}/{1}）',
+    wasm: '載入 hook.wasm 失敗（HTTP {0}）',
+    noTemplate: '缺少解密範本',
+    template: '解析解密範本失敗：{0}',
+    decrypt: '解密失敗：{0}',
+    write: '寫入 OPFS 不完整（{0}/{1}）',
   },
   en: {
     wasm: 'Failed to load hook.wasm (HTTP {0})',

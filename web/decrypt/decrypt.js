@@ -407,7 +407,7 @@
       if (navigator.storage.estimate) {
         const { quota, usage } = await navigator.storage.estimate();
         // 解碎片时碎片文件与输出文件同时存在，峰值约为两倍文件大小
-        if (quota && quota - (usage || 0) < size * 2.1) throw new Error('OPFS 剩余配额不足');
+        if (quota && quota - (usage || 0) < size * 2.1) throw new Error('OPFS 剩餘配額不足');
       }
       const id = crypto.randomUUID();
       const name = `${id}.m4a`;
